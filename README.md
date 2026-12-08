@@ -83,6 +83,8 @@ Independent local checks passed 144 kernel cases and recomputed reported losses 
 
 Read the [evaluation summary and limitations](evaluation/README.md), [methodology](evaluation/methodology.md), [exact shared prompt](evaluation/prompt.txt), and [machine-readable results](evaluation/results.json). These are sanitized summaries of a local study, not a self-contained benchmark distribution. Raw sessions, training data, checkpoints, and the machine-specific harness are not included.
 
+The revised runs made 52 tool calls versus 49 for the original. We did not demonstrate fewer useless calls or mitigation of a research-framing effect. See the [comparison with the task-framing study](docs/related-study.md).
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). [Proposed next improvements](docs/next-improvements.md) are explicitly untested and are not included in v0.3.0. Please preserve the distinction between a suggestion and a measured result.
