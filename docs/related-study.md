@@ -11,6 +11,7 @@ No reduction was demonstrated. We did not define or blindly label a category of 
 | Measure | Original v0.1 | Revised v0.3 |
 |---|---:|---:|
 | All tool calls | 49 | 52 |
+| Model turns | 53 | 56 |
 | PowerShell calls | 25 | 27 |
 | Read calls | 6 | 7 |
 | Write calls | 12 | 11 |

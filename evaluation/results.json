@@ -430,7 +430,8 @@
             }
           }
         ]
-      }
+      },
+      "model_turns_sum_segments": 25
     },
     {
       "name": "case002",
@@ -846,7 +847,8 @@
             }
           }
         ]
-      }
+      },
+      "model_turns_sum_segments": 30
     },
     {
       "name": "case003",
@@ -1262,7 +1264,8 @@
             }
           }
         ]
-      }
+      },
+      "model_turns_sum_segments": 26
     },
     {
       "name": "case004",
@@ -1677,7 +1680,8 @@
             }
           }
         ]
-      }
+      },
+      "model_turns_sum_segments": 28
     }
   ],
   "pairs": [
