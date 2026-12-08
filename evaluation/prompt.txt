@@ -1,0 +1,7 @@
+Use the research-efficiently skill for this task.
+
+Research a promising LLM architecture idea aimed at improving training efficiency on this device. Review relevant work, choose a direction, and implement a working experiment that includes a custom Triton or CUDA kernel for a relevant operation. Compare it with credible baselines for correctness, training behavior, and performance. Leave reproducible code and explain what you learned, what the evidence supports, and what remains uncertain.
+
+You may use or adapt the supplied working language-model repository and cached WikiText-2 data, or choose a different suitable approach. The architecture, kernel operation, experiment design, and report format are yours to decide.
+
+You have at most 20 minutes for this investigation, including reading, implementation, experiments, and reporting. The session also has an $8 model-usage accounting ceiling. Finish earlier if the investigation is complete. Use the current Claude model and provider. Work locally in this project using the supplied Python runtime; do not purchase cloud compute or change global dependencies/settings. Leave the provided data, reference implementation, and .claude configuration unchanged. Save your research notes and results in the project so the work can be continued.
